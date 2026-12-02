@@ -1,0 +1,21 @@
+# 配置与日志（含密钥，绝不提交）
+llm_config.json
+log.txt
+*.log
+
+# 打包产物
+build/
+dist/
+*.exe
+*.spec.bak
+__pycache__/
+*.pyc
+
+# 模型与缓存
+models/
+fastembed_cache/
+.models_cache/
+.tmp/
+
+# 运行时临时文件
+[0-9a-z_]{6,10}

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "q1",
+    "question": "要求模型在给出最终结论前先写出推理过程的策略叫什么？",
+    "must_contain": [
+      "一步一步推理",
+      "得出结论"
+    ],
+    "source": "01_思维链推理.md",
+    "placeholder": "推理策略说明"
+  },
+  {
+    "id": "q2",
+    "question": "怎么检测模型输出里有没有不当内容？",
+    "must_contain": [
+      "Moderation",
+      "审核"
+    ],
+    "source": "02_检查输出.md",
+    "placeholder": "内容安全检查"
+  },
+  {
+    "id": "q3",
+    "question": "如何判断模型的回答和资料里给出的产品信息是否一致？",
+    "must_contain": [
+      "产品信息"
+    ],
+    "source": "02_检查输出.md",
+    "placeholder": "一致性问题"
+  },
+  {
+    "id": "q4",
+    "question": "把大任务拆成几段交给模型处理能带来什么成本收益？",
+    "must_contain": [
+      "降低成本"
+    ],
+    "source": "03_链式Prompt.md",
+    "placeholder": "分阶段处理价值"
+  },
+  {
+    "id": "q5",
+    "question": "什么情况下不适合把任务拆成多个步骤？",
+    "must_contain": [
+      "不必要"
+    ],
+    "source": "03_链式Prompt.md",
+    "placeholder": "适用边界"
+  },
+  {
+    "id": "q6",
+    "question": "用审查接口给模型输出打分的做法是怎么做的？",
+    "must_contain": [
+      "审查 API",
+      "评估输出"
+    ],
+    "source": "02_检查输出.md",
+    "placeholder": "输出评估方式"
+  },
+  {
+    "id": "q7",
+    "question": "解释思维链和链式提示的区别时用了什么比喻？",
+    "must_contain": [
+      "烹饪",
+      "分阶段"
+    ],
+    "source": "03_链式Prompt.md",
+    "placeholder": "两种策略对比"
+  }
+]

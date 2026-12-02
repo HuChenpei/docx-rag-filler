@@ -1,0 +1,11 @@
+{
+  "accounts": [
+    {
+      "alias": "deepseek",
+      "api_key": "",
+      "base_url": "https://api.deepseek.com",
+      "model_name": "deepseek-chat",
+      "serp_api_key": ""
+    }
+  ]
+}

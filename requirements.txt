@@ -1,0 +1,20 @@
+# 前端
+gradio>=4.0,<6.0
+
+# 文档解析
+pypdf>=4.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# 向量库（内存模式）
+chromadb>=1.0.0
+
+# 向量化：默认 fastembed（ONNX，无需 PyTorch）
+#   EMBED_BACKEND=st 时可改用 sentence-transformers
+fastembed>=0.4.0
+numpy>=1.26.0
+# sentence-transformers>=2.2.0   # 仅在 EMBED_BACKEND=st 时需要
+
+# 工作流
+langgraph>=0.2.0
